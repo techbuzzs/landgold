@@ -9,10 +9,11 @@ export const themes = {
 export type Theme = keyof typeof themes;
 
 export const APP_CONFIG = {
-  APP_ID: "starter",
-  APP_SLUG: "focus-planner",
-  APP_NAME: "Focus Planner",
-  APP_SHORT_NAME: "Focus",
-  APP_TAGLINE: "Plan your focus time and breaks in one place.",
+  APP_ID: "58",
+  APP_SLUG: "landgold",
+  APP_NAME: "India Land & Gold Unit Converter",
+  APP_SHORT_NAME: "LandGold",
+  APP_TAGLINE: "Convert Sq. Yards, Gunta, Acre, Cent, Bigha, Tola, and Grams with instant land plot and gold valuation.",
+  CATEGORY: "utilities",
   DEFAULT_THEME: "paper-light" as Theme,
 };

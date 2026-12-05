@@ -1,0 +1,21 @@
+{
+  "id": "58",
+  "slug": "landgold",
+  "name": "India Land & Gold Unit Converter",
+  "tagline": "Convert Sq. Yards, Gunta, Acre, Cent, Bigha, Tola, and Grams with instant land plot and gold valuation.",
+  "category": "utilities",
+  "status": "incubating",
+  "hosting": "github-pages",
+  "primaryUrl": "https://landgold.004044.xyz",
+  "secondaryUrl": "https://landgold.004044.xyz",
+  "related": [
+    "85",
+    "86",
+    "41"
+  ],
+  "tags": [
+    "web",
+    "pwa",
+    "android"
+  ]
+}
